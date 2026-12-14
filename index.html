@@ -125,7 +125,7 @@ footer { color:var(--muted); font-size:0.88rem; padding:20px 0 28px; border-top:
 <h2>Research Summary</h2>
 <p>Computer Science graduate specializing in Artificial Intelligence and Robotics, with research experience in dual arm manipulation, perception guided planning, and autonomous navigation. My work centers on generalizable robot manipulation, focusing on Vision Language Action architectures that remain robust under unseen workspace conditions, combining deep learning, computer vision, SLAM, and classical robotics methods within ROS2 based systems. This experience spans designing, developing, and deploying end to end intelligent systems whose competence extends reliably beyond controlled training conditions.</p>
 <ul class="interests" aria-label="Research interests">
-<li>Vision-language-action models</li><li>Dual-arm manipulation</li><li>Perception-guided planning with VLMs</li><li>Generalization to unseen workspaces</li><li>SLAM and autonomous navigation</li>
+<li>Vision-language-action models</li><li>Hybrid learned and geometric control</li><li>Dual-arm manipulation</li><li>Perception-guided planning with VLMs</li><li>Generalization to unseen workspaces</li><li>SLAM and autonomous navigation</li>
 </ul>
 </div></section>
 
@@ -155,9 +155,10 @@ footer { color:var(--muted); font-size:0.88rem; padding:20px 0 28px; border-top:
 <h3 style="font-size:1.02rem;margin:26px 0 10px">Presented, under review and in preparation</h3>
 <ul class="pubs" style="list-style:none;padding:0;margin:0">
 <li data-y="2026"><div><b>Niranjan P</b>, Mukunth S, Benil T. <i>Enhanced Composite Deterministic Finite Automaton with Deep Neural Segmentation and Vision-Language Synthesis for Brain Tumor Progression Analysis and Risk Stratification.</i> Presented at the First IEEE International Conference on Intelligent Electronics &amp; Computational System (IECS 2026), VIT Bhopal, India, 17 to 18 July 2026. Manuscript submitted, publication pending.</div></li>
-<li data-y="2026"><div><b>Niranjan P</b>, Mukunth S, Kavin Karthik V, Arunkumar V. <i>Real Time Hand Gesture Recognition for Quadruped Robot Control: Stream Level Evaluation of Temporal Modeling Architectures and Command Safety.</i> Presented at the Fifth International Conference on Robotics, Intelligent Automation and Control Technologies (RIACT 2026), Vellore Institute of Technology, Chennai, India, 5 to 7 February 2026. Not published in the proceedings; submitted to the Journal of Real-Time Image Processing (Springer) and under review.</div></li>
+<li data-y="2026"><div><b>Niranjan P</b>, Mukunth S, Kavin Karthik V, Arunkumar V. <i>Real Time Hand Gesture Recognition for Quadruped Robot Control: Stream Level Evaluation of Temporal Modeling Architectures and Command Safety.</i> Presented at the Fifth International Conference on Robotics, Intelligent Automation and Control Technologies (RIACT 2026), Vellore Institute of Technology, Chennai, India, 5 to 7 February 2026. Not published in the proceedings; under review.</div></li>
 <li data-y="2026"><div><b>Niranjan P</b>, S. M. Bhagya P. Samarakoon, M. A. Viraj J. Muthugala, Mohan Rajesh Elara, Vatchala S. <i>Towards Autonomous Bed Making: Perception Guided VLM Planning for Mobile Manipulation.</i> Manuscript in preparation.</div></li>
 <li data-y="2026"><div><i>RGB, Depth, and Thermal Fusion for Autonomous Fruit Ripeness Detection and Selective Harvesting.</i> Manuscript in preparation.</div></li>
+<li data-y="2026"><div><i>Hybrid VLA and Geometry Control for Bimanual Manipulation.</i> Manuscript in preparation.</div></li>
 </ul>
 </div></section>
 
@@ -174,6 +175,19 @@ footer { color:var(--muted); font-size:0.88rem; padding:20px 0 28px; border-top:
 </div>
 
 <details class="proj" data-s="prep">
+<summary><span class="ttl">Hybrid VLA and Geometry Control for Bimanual Manipulation</span><span class="st">A*STAR IAIC · Jul to Dec 2026 · manuscript in preparation</span></summary>
+<div class="pbody">
+<p>A dual-arm robot that uses a learned vision-language-action policy where it is strong, coordinated motion of both arms, and geometry where precision matters: setting goals, making contact and checking results.</p>
+<ul>
+<li>Designed a hybrid architecture for dual-arm manipulation. A fine-tuned VLA (SmolVLA) generates coordinated free-space motion, while geometry grounds goals with SAM 3 and depth, executes contact, and verifies outcomes. Median hand error was 6.0 cm, against 18.6 cm for staying put.</li>
+<li>Built a calibrated sample-and-verify switching layer that chooses move by move between a learned proposal and a fallback, with a world model rehearsal tested alongside. Clean learned plans rose from 0.43 to 0.82 of cover states.</li>
+<li>Developed goal-conditioned skill reuse, transferring skills from cover demonstrations to unseen objects without new demonstrations, with geometry-derived goals as the interface to the policy.</li>
+<li>Deployed and evaluated the system on a dual-arm robot across multiple layouts.</li>
+</ul>
+</div>
+</details>
+
+<details class="proj" data-s="prep">
 <summary><span class="ttl">Towards Autonomous Bed Making: Perception Guided VLM Planning for Mobile Manipulation</span><span class="st">SUTD ROAR Lab · Dec 2025 to Jun 2026 · manuscript in preparation, 1st author</span></summary>
 <div class="pbody">
 <p>A mobile manipulator that makes a bed on its own. A vision-language model plans the steps, and a perception layer checks what the model says against what the cameras actually see, which cuts down spatial hallucinations.</p>
@@ -187,7 +201,7 @@ footer { color:var(--muted); font-size:0.88rem; padding:20px 0 28px; border-top:
 </details>
 
 <details class="proj" data-s="rev">
-<summary><span class="ttl">Real Time Hand Gesture Recognition for Quadruped Robot Control: Stream Level Evaluation of Temporal Modeling Architectures and Command Safety</span><span class="st">Jul 2025 to present · presented at RIACT 2026; under review at the Journal of Real-Time Image Processing (Springer) · 1st author</span></summary>
+<summary><span class="ttl">Real Time Hand Gesture Recognition for Quadruped Robot Control: Stream Level Evaluation of Temporal Modeling Architectures and Command Safety</span><span class="st">Jul 2025 to present · presented at RIACT 2026; under review · 1st author</span></summary>
 <div class="pbody">
 <p>A study of how gesture recognition models behave on live video streams, and how to stop a wrong gesture from becoming a wrong robot command.</p>
 <ul>
@@ -290,7 +304,7 @@ footer { color:var(--muted); font-size:0.88rem; padding:20px 0 28px; border-top:
 <section id="experience"><div class="in">
 <h2>Experience</h2>
 <ul class="tl">
-<li><span class="when">Jul 2026 to present</span><div><span class="ttl2">Research Officer (Statistical)</span><br>A*STAR Institute of Advanced Intelligence and Computing (IAIC), Singapore</div></li>
+<li><span class="when">Jul 2026 to Dec 2026</span><div><span class="ttl2">Research Officer (Statistical)</span><br>A*STAR Institute of Advanced Intelligence and Computing (IAIC), Singapore<br><span class="meta">Hybrid VLA and Geometry Control for Bimanual Manipulation</span></div></li>
 <li><span class="when">Dec 2025 to Jun 2026</span><div><span class="ttl2">Visiting Scholar</span>, Robotics and Automation Research (ROAR) Laboratory, SUTD, Singapore<br><span class="meta">Towards Autonomous Bed Making: Perception Guided VLM Planning for Mobile Manipulation</span></div></li>
 <li><span class="when">May to Jul 2025</span><div><span class="ttl2">Visiting Scholar</span>, ROAR Laboratory, SUTD, Singapore<br><span class="meta">Osprey: Autonomous Cleaning Robot in Contaminated Environments (remote teleoperation platform)</span></div></li>
 <li><span class="when">Jun to Jul 2024</span><div><span class="ttl2">Visiting Scholar</span>, ROAR Laboratory, SUTD, Singapore<br><span class="meta">Online Coverage Path Planning in LIDAR Perception Constrained Environments</span></div></li>
@@ -318,7 +332,7 @@ footer { color:var(--muted); font-size:0.88rem; padding:20px 0 28px; border-top:
 </div></section>
 
 </main>
-<footer><div class="in"><span>Niranjan Prabakar · Singapore · <a href="mailto:niranjanprabakar325@gmail.com">niranjanprabakar325@gmail.com</a></span><p class="fine">Last updated October 2026 · <a href="#top">Back to top</a></p></div></footer>
+<footer><div class="in"><span>Niranjan Prabakar · Singapore · <a href="mailto:niranjanprabakar325@gmail.com">niranjanprabakar325@gmail.com</a></span><p class="fine">Last updated December 2026 · <a href="#top">Back to top</a></p></div></footer>
 
 <script>
 (function () {
